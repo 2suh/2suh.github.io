@@ -122,6 +122,7 @@ at the Department of Computer Science, Yonsei University, under the supervision 
 
 - <span class="pub-title">**<a href="https://dl.acm.org/doi/abs/10.14778/3849423.3849424" target="_blank" rel="noopener noreferrer">
   MEPID-Join: Scaling Processing-in-DIMM Joins Using Adaptive Key-Level Replication
+</a>**</span>
   <span class="pub-authors">
   **Suhyun Lee**, Hanna Cha, Chaemin Lim, Hanjun Kim, and Youngsok Kim
   </span>
