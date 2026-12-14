@@ -127,7 +127,7 @@ at the Department of Computer Science, Yonsei University, under the supervision 
   **Suhyun Lee**, Hanna Cha, Chaemin Lim, Hanjun Kim, and Youngsok Kim
   </span>
   <span class="pub-venue">
-  53rd International Conference on Very Large Data Bases (**VLDB**), Aug. 2027 (to appear)
+  53rd International Conference on Very Large Data Bases (**VLDB**), Aug. 2027
   </span>
 
 - <span class="pub-title">**<a href="https://dl.acm.org/doi/10.1145/3856347" target="_blank" rel="noopener noreferrer">
@@ -137,7 +137,7 @@ at the Department of Computer Science, Yonsei University, under the supervision 
   Sungchul Lee, **Suhyun Lee**, Hanna Cha, Chaemin Lim, and Youngsok Kim
   </span>
   <span class="pub-venue">
-  2027 ACM International Conference on Management of Data (**SIGMOD**), Jun. 2027 (to appear)
+  2027 ACM International Conference on Management of Data (**SIGMOD**), Jun. 2027
   </span>
 
 - **RecoNN: A Resource Contention-Aware Runtime for Latency-Sensitive On-Device Inference**
