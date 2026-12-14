@@ -120,7 +120,8 @@ at the Department of Computer Science, Yonsei University, under the supervision 
 ## Publication
 {: #publications .section-anchor}
 
-- **MEPID-Join: Scaling Processing-in-DIMM Joins Using Adaptive Key-Level Replication**
+- <span class="pub-title">**<a href="https://dl.acm.org/doi/abs/10.14778/3849423.3849424" target="_blank" rel="noopener noreferrer">
+  MEPID-Join: Scaling Processing-in-DIMM Joins Using Adaptive Key-Level Replication
   <span class="pub-authors">
   **Suhyun Lee**, Hanna Cha, Chaemin Lim, Hanjun Kim, and Youngsok Kim
   </span>
@@ -128,7 +129,9 @@ at the Department of Computer Science, Yonsei University, under the supervision 
   53rd International Conference on Very Large Data Bases (**VLDB**), Aug. 2027 (to appear)
   </span>
 
-- **GJP: Fast and Efficient Join-Project Query Processing on GPUs Using Density-Aware Matrix Multiplication**
+- <span class="pub-title">**<a href="https://dl.acm.org/doi/10.1145/3856347" target="_blank" rel="noopener noreferrer">
+  GJP: Fast and Efficient Join-Project Query Processing on GPUs Using Density-Aware Matrix Multiplication
+</a>**</span>
   <span class="pub-authors">
   Sungchul Lee, **Suhyun Lee**, Hanna Cha, Chaemin Lim, and Youngsok Kim
   </span>
